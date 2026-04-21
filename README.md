@@ -1,4 +1,5 @@
 🧠 What I Learned From This Challenge
+
 📌 1. Understanding Git Warnings (LF vs CRLF)
 LF (Line Feed) → used by Mac/Linux
 CRLF (Carriage Return + Line Feed) → used by Windows
