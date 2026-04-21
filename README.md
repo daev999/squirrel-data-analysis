@@ -61,24 +61,22 @@ squirrel_count.to_csv("squirrel_count.csv")
 👉🏾 Saves results to a file
 
 💬 Reflection
-
-This project helped me move from just learning Python to actually working with real data.
+* This project helped me move from just learning Python to actually working with real data.
 
 I learned how to:
+* break problems into steps
+* debug errors
+* use pandas for data analysis
+* track progress using Git
 
-break problems into steps
-debug errors
-use pandas for data analysis
-track progress using Git
 📁 Output Example
-
-,Fur Color,Count
-0,Gray,2473
-1,Black,103
-2,Cinnamon,392
+Fur, Color,    Count
+0,   Gray,     2473
+1,   Black,    103
+2,   Cinnamon, 392
 
 🚀 Tools Used
-Python
-Pandas
-Git
-GitHub
+* Python
+* Pandas
+* Git
+* GitHub
